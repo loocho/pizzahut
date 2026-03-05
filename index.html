@@ -1,0 +1,458 @@
+
+<!doctype html>
+<html lang="en-gb">
+<head>
+    <title>Pizza Hut - Style Guide</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="author" href="http://globant.com>
+    <!--[if (gt IE 8) | (IEMobile)]><!-->
+    <link href="css/base.css" rel="stylesheet" />
+    <!--<![endif]-->
+    <!--[if (lt IE 9) & (!IEMobile)]>
+    <link href="css/IE8Support.css" rel="stylesheet" />
+    <![endif]-->
+    <link href='http://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
+    <link href="css/base.css" rel="stylesheet" type='text/css'/>
+    <script>
+        function supportsSVG() {
+            return !!document.createElementNS && !!document.createElementNS('http://www.w3.org/2000/svg', "svg").createSVGRect;
+        }
+        if ('querySelector' in document && 'localStorage' in window && 'addEventListener' in window) {
+            document.documentElement.className = "js";
+        }
+        if (supportsSVG()) {
+            document.documentElement.className += " svg";
+        }
+    </script>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="language" content="english">
+    <meta name="robots" content="noodp,noydir">
+</head>
+
+
+
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <div class="row">
+                <h1 class="ir">Pizza Hut</h1>
+                <p>Pizza Hut USA Mobile Website<br>
+                    UI Style Guide<span class="wideBreak"> </span>Febrary 2015<span class="wideBreak"> </span>v5.1
+                </p>
+            </div>
+        </div>
+
+        <div class="row" id="headings">
+            <h2 class="metaHeader">Heading Sizes</h2>
+            <h1><span>Top level heading</span> 34px</h1>
+            <h2><span>Second level heading</span> 26px</h2>
+            <h3><span>Third level heading</span> 22px</h3>
+            <h4><span>Fourth level heading</span> 18px</h4>
+       
+        </div>
+        <div class="row" id="interstateBlack">
+            <h2 class="metaHeader">Heading font</h2>
+            <p class="fakeHeader">
+                ABCDEFGHIJKMNOPQRSRTUVWXYZ<br>
+                abcdefghijklmnopqrstuvwxyz<br>
+                01232456789
+            </p>
+          
+            <h1 class="fakeHeader">This is united sans semi condensed heavy</h1>
+            
+            <h2 style="text-transform: uppercase;" class="fakeHeader">This is united sans semi condensed heavy</h2>
+                
+        </div>
+        <div class="row" id="paragraph">
+            <h2 class="metaHeader">Paragraph</h2>
+
+            <div class="row">
+                <div class="half column">
+                    <h3>Third level heading</h3>
+                    <p>Nihit liquam rem est, cores erciis est, cullaud itaquo milias autas <a href="#">toasted Cheddar crust</a> nestem nis eos alic tet, se nat labo. Nequate reictur ui illaccu pidebis anture liberibusae sim est quaspe vendem volupta ectorem porios soloris alibusciis.</p>
+                </div>
+                <div class="half column">
+                    <h5>Fifth level heading</h5>
+                    <p>Reictur ui illaccu pidebis <strong>bold emphasis</strong> quaspe vendem volupta porios solori.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="fontStacks">
+            <h2 class="metaHeader">Font stacks</h2>
+            <p>font-family: 'UnitedSans', tahoma, helvetica, arial, sans-serif;</p>
+            <p>font-family: 'Roboto', helvetica, arial, sans-serif;</p>
+        </div>
+
+        <div class="row" id="colours">
+            <h2 class="metaHeader">Colors</h2>
+            <h1 style="color: #d4a26f;">Primary</h1>
+            <ul class="metaPalette clearfix">
+                <li id="palette1">
+                    <span class="colourBlock">#ed1c24</span>
+        <h4>Marinara Red</h4>
+                </li>
+                <li id="palette2">
+                    <span class="colourBlock">#d4a26f</span>
+                   <h4>Tan</h4>
+                </li>
+                <li id="palette3">
+                    <span class="colourBlock">#000000</span>
+                  <h4>Black</h4>
+                </li>
+                <li id="palette4">
+                    <span class="colourBlock">#ffffff</span>
+                   <h4>White</h4>
+                </li>
+            </ul>
+
+
+
+            <h1 style="color: #d4a26f;">Secondary</h1>
+            <ul class="metaPalette clearfix secondary">
+                <li id="palette5">
+                    <span class="colourBlock">#252523</span>
+                    <h4>Cast-iron dark</h4>
+                </li>
+                <li id="palette6">
+                    <span class="colourBlock">#827c7b</span>
+                    <h4>Cast-iron medium</h4>
+                </li>
+                <li id="palette7">
+                    <span class="colourBlock">#aeaeae</span>
+                    <h4>Cast-iron light</h4>
+                </li>
+                <li id="palette8">
+                    <span class="colourBlock">#b9b195</span>
+                    <h4>Taupe</h4>
+                </li>
+                <li id="palette9">
+                    <span class="colourBlock">#fed75f</span>
+                    <h4>Yellow</h4>
+                </li>
+            </ul>
+
+
+        
+        </div>
+     
+        <div class="row" id="productPanels">
+            <h2 class="metaHeader">Product Panels</h2>
+            <div class="row">
+                <div class="half column">
+                    <div class="productCard" id="productCard1">
+                        <div class="productCardImage">
+                            <img src="images/pizza-card.png" />
+                        </div>
+                        <div class="productCardDetails">
+                            <h4>Meat Lover's Pizza</h4>
+                            <p>Piled high with pepperoni, beef, seasoned pork sausage, ham, all-natural Italian sausage and bacon.</p>
+                            <div class="buttonGrouping">
+                                <a href="#" class="button">Get started</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="half column">
+                    <div class="productCard" id="productCard2">
+                        <div class="productCardImage">
+                            <img src="images/pizza-card.png" />
+                            <p class="price"><span class="dollar">$</span>15.00</p>
+                        </div>
+                        <div class="productCardDetails">
+                            <h4>Meat Lover's Pizza</h4>
+                            <p>Piled high with pepperoni, beef, seasoned pork sausage, ham, all-natural Italian sausage and bacon.</p>
+
+                            <div class="buttonGrouping">
+                                <div class="productSelectWrapper">
+                                    <div class="minor">
+                                        <div class="customSelectWrapper">
+                                            <div class="customSelect"><span>L</span></div>
+                                            <ul class="customSelectOptions">
+                                                <li><a href="#"><h5>Large</h5><p>Feeds 3-5 people</p></a></li>
+                                                <li><a href="#"><h5>Medium</h5><p>Feeds 2-4 people</p></a></li>
+                                                <li><a href="#"><h5>Personal Pan Pizza</h5><p>Feeds 1 person</p></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="major">
+                                        <div class="customSelectWrapper">
+                                            <div class="customSelect"><span>NEW Hand-Tossed Pizza</span></div>
+                                            <ul class="customSelectOptions">
+                                                <li><a href="#"><h5>3 Cheese Stuffed Crust</h5><p>The 3 Cheese Stuffed Crust Pizza is a blend of three cheeses, Mozzarella, White Cheddar and Provolone, stuffed inside of a hand-tossed style crust to give you unbelievable cheese flavor.</p></a></li>
+                                                <li><a href="#"><h5>Cheesy Bites Pizza</h5><p>A Large pizza surrounded with 28 poppable bites that are filled with cheese and served with a marinara dipping sauce.</p></a></li>
+                                                <li><a href="#"><h5>NEW Hand-Tossed Pizza</h5><p>Our Hand-Tossed is one-of-a-kind. It's handcrafted with a lighter airier crust and is brushed with garlic buttery seasoning.</p></a></li>
+                                                <li><a href="#"><h5>Pan Pizza</h5><p>Our Pan Pizza is America's favorite! The thick crust is baked to golden perfection, crispy on the outside, soft and chewy on the inside.</p></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="productSelectWrapper">
+                                    <div class="minor">  <a href="#" class="button secondary">Customize</a>       </div>
+                                    <div class="major"><a href="#" class="button">Add to order</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row" id="panels">
+            <h2 class="metaHeader">Panels</h2>
+            <div class="panel">
+                <form>
+                    <fieldset>
+                        <input type="text" class="textInput" placeholder="Input within a panel" />
+                        <br><br>
+                        <h3>Form title goes here</h3>
+                        <p class="required">*required</p>
+                        <div class="row">
+                            <label>First Name<abbr title="required" class="required">*</abbr></label>
+                            <input type="text" class="textInput" placeholder="First name" />
+                        </div>
+                        <div class="row">
+                            <label>Second Name<abbr title="required" class="required">*</abbr></label>
+                            <input type="text" class="textInput error" placeholder="Second name" />
+                            <p class="errorMessage">Please enter your second name<span></span></p>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+
+        <div class="row" id="selectionList">
+            <h2 class="metaHeader">Selection List</h2>
+            <div class="panel selectionListPanel">
+                <ul class="selectionList">
+                    <li class="active">
+                        <a href="#">
+                            <div class="roundelColumn"><span class="roundel">1</span></div>
+                            <p>Quiatusda sedigenimus exceperi bea dia dolorro odio derit qui derspedio. </p>
+                            <span class="button">Select</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="roundelColumn">
+                                <span class="roundel">2</span>
+                            </div>
+                            <p>Quiatusda sedigenimus exceperi bea dia dolorro odio derit qui derspedio. </p>
+                            <span class="button">Select</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="roundelColumn">
+                                <span class="roundel">3</span>
+                            </div>
+                            <p>Quiatusda sedigenimus exceperi bea dia dolorro odio derit qui derspedio. </p>
+                            <span class="button">Select</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row" id="forms">
+            <h2 class="metaHeader">Form elements</h2>
+            <form>
+                <fieldset>
+                    <input type="text" class="textInput" placeholder="A standard text input" />
+                    <textarea placeholder="A multiple line text input"></textarea>
+                    <div class="dropdown">
+                        <select>
+                            <option value="1">A standard dropdown</option>
+                            <option value="2">Lorem ipsum dolor sit</option>
+                            <option value="3">Amet consectetur adipiscing</option>
+                            <option value="4">Elit. Quisque enim metus</option>
+                            <option value="5">Mollis nec ultricies</option>
+                            <option value="6">Semper quis mauris</option>
+                            <option value="7">Ut aliquam ultricies velit</option>
+                            <option value="8">Velit ut volutpat</option>
+                        </select>
+                    </div>
+                    <button class="primaryButton">Large Submit</button>
+                    <button class="primaryButton disabled">Large Submit (disabled)</button>
+                </fieldset>
+            </form>
+        </div>
+       
+
+        <div class="row" id="buttons">
+            <h2 class="metaHeader">Buttons</h2>
+            <div class="row">
+                <div class="half column">
+                    <p><a href="#" class="button">Primary button (action)</a></p>
+                    <p><a href="#" class="button small">Primary button (link)</a></p>
+                </div>
+                <div class="half column">
+                    <p><a href="#" class="button secondary">Secondary button (action)</a></p>
+                    <p><a href="#" class="button secondary small">Secondary button (link)</a></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="half column">
+                    <p><button class="button ">Add to Order</button></p>
+                </div>
+                <div class="half column"><p><button class="button  small">Add to Order</button></p></div>
+            </div>
+            <div class="row">
+                <div class="half column">
+                    <p><button class="button ">Continue</button></p>
+
+                </div>
+                <div class="half column">
+                    <p><button class="button  small">Continue</button></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="half column">
+                    <p><a href="#" class="button">Select</a></p>
+                </div>
+                <div class="half column">
+                    <p><a href="#" class="button small">Select</a></p>
+                </div>
+            </div>
+            <!--
+            <div class="row">
+                <div class="focusPanel">
+                    <div class="innerPadding clearfix">
+                        <div style="float:left;width:50%;">
+                            <span class="relativeWrapper"><a href="#" class="cartIcon"><span class="ir">Cart</span></a></span>
+                        </div><div style="float:left;width:50%;">
+                            <span class="relativeWrapper"><a href="#" class="cartIcon"><span class="ir">Cart</span><span class="roundel">1</span></a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                /-->
+            <div class="row">
+                <div class="focusPanel">
+                    <table class="cartSummary">
+                        <tr>
+                            <td>
+                                <h4>1<span style="text-transform:none;">x</span> Honey BBQ Chicken</h4>
+                                <div class="cost">
+                                    <span class="dollar">$</span>11.00
+                                    <div class="buttonGroup">
+                                        <a href="#" class="button small secondary">Edit</a>
+                                        <a href="#" class="button small ">Remove</a>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Waffle Fries
+                                <div class="cost">
+                                    <span class="dollar">$</span>3.00
+                                    <div class="buttonGroup">
+                                        <a href="#" class="button small secondary">Edit</a>
+                                        <a href="#" class="button small ">Remove</a>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                1<span style="text-transform:none;">x</span> Pepsi<sup>&reg;</sup> 2 Liter
+                                <div class="cost">
+                                    <span class="dollar">$</span>3.00
+                                    <div class="buttonGroup">
+                                        <a href="#" class="button small secondary">Edit</a>
+                                        <a href="#" class="button small ">Remove</a>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="row" id="tables">
+            <h2 class="metaHeader">Table of Information</h2>
+            <div class="tablePanel">
+                <h2>Table of information</h2>
+                <table>
+                    <tr>
+                        <th class="primary">&nbsp;</th>
+                        <th>Lorism</th>
+                        <th>Dussi</th>
+                        <th>Lemiou</th>
+                        <th>Voultiespe</th>
+                        <th>Dolloro</th>
+                    </tr>
+                    <tr>
+                        <td class="primary">Consectetur adipiscing elit</td>
+                        <td>10</td>
+                        <td>20</td>
+                        <td>30</td>
+                        <td>40</td>
+                        <td>50</td>
+                    </tr>
+                    <tr class="alternate">
+                        <td class="primary">Consectetur adipiscing elit</td>
+                        <td>10</td>
+                        <td>20</td>
+                        <td>30</td>
+                        <td>40</td>
+                        <td>50</td>
+                    </tr>
+                    <tr>
+                        <td class="primary">Consectetur adipiscing elit</td>
+                        <td>10</td>
+                        <td>20</td>
+                        <td>30</td>
+                        <td>40</td>
+                        <td>50</td>
+                    </tr>
+                    <tr class="alternate">
+                        <td class="primary">Consectetur adipiscing elit</td>
+                        <td>10</td>
+                        <td>20</td>
+                        <td>30</td>
+                        <td>40</td>
+                        <td>50</td>
+                    </tr>
+                    <tr>
+                        <td class="primary">Consectetur adipiscing elit</td>
+                        <td>10</td>
+                        <td>20</td>
+                        <td>30</td>
+                        <td>40</td>
+                        <td>50</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="row" id="footer">
+            <h2 class="metaHeader">Alert box</h2>
+            <div class="alertBox">
+                <h3>Something's gone wrong</h3>
+                <p>Nihit liquam rem est, cores erciis est.</p>
+                <div class="alertButtons two">
+                    <a href="#" class="button">Continue</a> <a href="#" class="button secondary">Cancel</a>
+                </div>
+            </div>
+
+            </div>
+
+
+
+            <div class="row" id="footer">
+                <h2 class="metaHeader">Footer Text</h2>
+                <p class="legal">Nihit liquam rem est, cores erciis est, cullaud itaquo milias autas eius nestem nis eos alic tet, se nat labo ui illaccu pidebis anture liberibusae sim est quaspe veupta ectorem porios soloris alibusciisit odis ratis essi optas et ut aliquaspita ex el millab idellis sinus, que nos dolorem consed estru nut otatur, inveliquam, corecabo. Officiumque velecup tassit quassim vel ipsa consequia voluptat expl dussi catomu ia quatem.</p>
+            </div>
+        </div>
+
+
+
+
+</body>
+</html>
